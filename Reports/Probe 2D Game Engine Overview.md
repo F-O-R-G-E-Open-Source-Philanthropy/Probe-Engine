@@ -83,7 +83,7 @@ Because Probe was built to work inside the browser first (moreso than just as a 
 To kill that friction completely, we embedded **Monaco Editor** (the exact editor powering VS Code) directly into Probe. Double-clicking any script opens it right inside the workspace with syntax highlighting, Probe snippets, and `Ctrl+S` saving—100% offline.
 
 <p align="center">
-  <img src="https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/IMG's/report/Monaco%20Editor%20Open%20on%20Script%20Click.gif?raw=true" alt="Embedded Monaco Editor Opening on Script Double-Click" width="85%" />
+  <img src="https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/IMG's/report/Monaco%20Editor%20Open%20on%20Script%20Click.gif?raw=true" alt="Embedded Monaco Editor Opening on Script Double-Click" width="400" />
   <br />
   <em>Double-clicking a script launches the embedded offline Monaco Editor immediately—zero export/re-upload friction.</em>
 </p>
@@ -94,7 +94,7 @@ Outside of the standard 2D primitives Unity normally ships with (Square, Circle)
 We also included a dedicated **Physics Box 2D** preset that spawns pre-wired with both a `Rigidbody2D` and `Collider2D` already attached, so anyone can drop it in, hit Play, and test the physics system immediately without hunting through menus first.
 
 <p align="center">
-  <img src="https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/IMG's/report/Primitives%20in%20Probe%202D.gif?raw=true" alt="Expanded 2D Primitives and Physics Box in Probe 2D" width="85%" />
+  <img src="https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/IMG's/report/Primitives%20in%20Probe%202D.gif?raw=true" alt="Expanded 2D Primitives and Physics Box in Probe 2D" width="400" />
   <br />
   <em>Expanded 2D primitives (including Triangle, Right-Angle Triangle, Half Circle, and Donut) alongside instant Physics Box 2D testing.</em>
 </p>
@@ -129,6 +129,12 @@ Most creative software—even giant commercial engines—uses a fragile **linear
 
 Probe flips that with a **text-based Atomic Delta Node Tree** paired with **Binary Asset Tombstoning**:
 
+<p align="center">
+  <img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fxkgkk18pubxv6p2l6dc9.png" alt="Git-Style Branching Node Graph Model" width="760" />
+  <br />
+  <em>Git-style branching node graph — the same parallel-timeline model powering Probe's non-linear History Tree, where edits fork into preserved branches instead of wiping out earlier work.</em>
+</p>
+
 * **Tiny File-Size Margins:** Instead of saving whole scenes, every edit is stored as a tiny plain-text JSON receipt (`prop`, `ent_add`, `comp_add`, `asset_meta`) weighing roughly **150 to 400 bytes**. Even **1,000+ edits** fit in a couple hundred kilobytes—smaller than a single uncompressed PNG sprite.
 * **Non-Destructive Branching:** Undoing and making a new edit automatically forks a visual subway-track branch (`● Main` vs. `⑂ Branch 2`). Nothing is lost, and you can jump across timelines anytime (`Ctrl+H`) using Lowest Common Ancestor (LCA) traversal.
 * **Survives Restarts:** Your entire Undo/Redo tree persists per project—up to **2,000 nodes** in Browser IndexedDB and **30,000+ nodes** via crash-safe append-only `.jsonl` journaling on Tauri Desktop.
@@ -157,15 +163,25 @@ Stack that on top of **advancing RAM prices** making decent laptops harder and h
 **That is why Probe exists—and why I'm building it with this specific mindset:**
 
 * **A Serious Stepping Stone, Not a Toy:** Probe is meant to give students and hobbyists on weaker devices genuine, polished, professional game-dev exposure—real scene hierarchies, components, Box2D physics, Monaco code editing, branching history, and dual-layer error diagnostics—without capping their ability to expand and make serious 2D work. When they eventually get stronger hardware and want to push into **Unity, Unreal, Godot, or Redot**, the habits and workflows they built in Probe carry straight over.
+
+| <img src="https://github.com/Unity-Technologies.png?size=128" alt="Unity Logo" width="72" /> | <img src="https://github.com/EpicGames.png?size=128" alt="Unreal Engine / Epic Games Logo" width="72" /> | <img src="https://github.com/godotengine.png?size=128" alt="Godot Engine Logo" width="72" /> | <img src="https://github.com/Redot-Engine.png?size=128" alt="Redot Engine Logo" width="72" /> |
+| :---: | :---: | :---: | :---: |
+| **Unity** | **Unreal Engine** | **Godot Engine** | **Redot Engine** |
+
+*Attribution: Engine logos and trademarks belong to their respective owners — Unity Technologies, Epic Games (Unreal Engine), Godot Engine (logo by Andrea Calabró, CC BY 4.0), and Redot Engine. Displayed for educational and ecosystem reference only.*
+
 * **Built to Be Self-Sustaining (Ship Stable, Not Early):** I build other tools and carry other commitments, so I'm being realistic and accountable up front: I know I would struggle with a heavy constant-maintenance load. That is why Probe is being designed to be **self-sustaining for long stretches without needing me to babysit it**, backed by enough clear documentation so people can advance or extend it however they see fit. I will make sure I release it **stable and not a moment sooner**—fairly well-polished, with clean error reporting so I can address immediate bugs—and let people build in confidence.
 
 ### 8+ Years of Free Learning Ready Out of the Box
 
 By aligning with classic Unity 5–2023 workflows and pairing industry-standard concepts with forgiving, beginner-minded features (like Plain-English Console explanations and branching Undo), newcomers immediately unlock **over 8 years of free tutorials** from key creators who taught a whole generation how to make games—lowering friction without limiting depth:
 
-| **Brackeys** | **Jimmy Vegas** | **Blackthornprod** |
+| [<img src="https://github.com/Brackeys.png?size=160" alt="Brackeys" width="110" />](https://www.youtube.com/@Brackeys) | [<img src="https://img.youtube.com/vi/L-81sc7Alx4/mqdefault.jpg" alt="Jimmy Vegas Unity Tutorials" width="175" />](https://www.youtube.com/@JimmyVegasUnity) | [<img src="https://github.com/BlackthornProd.png?size=160" alt="Blackthornprod" width="110" />](https://www.youtube.com/@Blackthornprod) |
 | :---: | :---: | :---: |
+| **[Brackeys](https://www.youtube.com/@Brackeys)** | **[Jimmy Vegas](https://www.youtube.com/@JimmyVegasUnity)** | **[Blackthornprod](https://www.youtube.com/@Blackthornprod)** |
 | Classic 2D Movement, Animation & C# Fundamentals | Step-by-Step Beginner Unity Courses & Game Logic | 2D Combat, Particles, Polish & Indie Game Design |
+
+*Attribution: Creator avatars, channel thumbnails, and tutorial trademarks belong to their respective creators (Brackeys, Jimmy Vegas, and Blackthornprod). Linked with gratitude for their free educational contributions to the game-dev community.*
 
 ---
 
