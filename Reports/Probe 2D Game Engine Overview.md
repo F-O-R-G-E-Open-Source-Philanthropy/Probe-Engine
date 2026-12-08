@@ -198,6 +198,6 @@ By aligning with classic Unity 5–2023 workflows and pairing industry-standard 
 **Signed:**
 
 **Cleon** — *Author & Lead Architect, Probe 2D Engine*
-*F.O.R.G.E. Open Source Philanthropy • December 7, 2026*
+*FORGE Open Source Philanthropy • December 7, 2026*
 
 *Disclosure: All architectural design, engineering decisions, philosophy, and technical content in this overview are authored by Cleon (Probe 2D Engine). Gemini AI was used to assist with Markdown structuring, formatting, and presentation styling.*
