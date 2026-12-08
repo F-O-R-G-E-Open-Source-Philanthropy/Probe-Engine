@@ -125,7 +125,7 @@ Probe isn't a quick canvas experiment anymore—by `v0.10.0`, the entire core fo
 
 One of the things I'm most excited about in Probe is the **History system** (`HistoryTree.js` + `HistoryPanel.js`).
 
-Most creative software—even giant commercial engines—uses a fragile **linear Undo stack**. Undo 8 steps, move one thing, and those 8 steps are gone forever. Why? Because snapshotting entire scenes and image assets on every click burns gigabytes of memory.
+Most creative software—even giant commercial engines—uses a **linear Undo stack**. Undo 8 steps, move one thing, and those 8 steps are gone forever. Why? Because snapshotting entire scenes and image assets on every click burns gigabytes of memory.
 
 Probe flips that with a **text-based Atomic Delta Node Tree** paired with **Binary Asset Tombstoning**:
 
