@@ -1,13 +1,10 @@
 # Probe 2D Engine: Branching History & Zero-Bloat Scaling Report
 
-![Report Type](https://img.shields.io/badge/Report-Spec_Analysis-0e639c?style=flat-square)
-![Engine Version](https://img.shields.io/badge/Probe_2D-v0.11.0-2ea043?style=flat-square)
-![Benchmark](https://img.shields.io/badge/Target-4GB_Chromebook_%7C_60_FPS-8957e5?style=flat-square)
-![Runtimes](https://img.shields.io/badge/Parity-Browser_(PWA)_%2B_Tauri_v2-1f6feb?style=flat-square)
-![Date](https://img.shields.io/badge/Date-Dec_7%2C_2026_%E2%80%A2_8:42_PM_EST-d29922?style=flat-square)
+**`Spec Analysis`** · **`Probe 2D v0.11.0`** · **`Target: 4 GB Chromebook | 60 FPS`** · **`Browser (PWA) + Tauri v2`** · **`Dec 7, 2026 • 8:42 PM EST`**
 
 > [!IMPORTANT]
 > **Published:** December 7, 2026 — 8:42 PM EST  
+> **Author & Lead Architect:** Cleon *(F.O.R.G.E. Open Source Philanthropy)*  
 > **Prepared for:** Stakeholders, Indie Game Developers, Contributors & Newsletter Subscribers  
 > **Core Benchmark:** Keep Probe 2D Engine genuinely powerful while running smoothly on a **4 GB Chromebook**—both in the Browser (PWA) and on Desktop (Tauri v2), with zero heavy installs and zero WASM bloat.
 
@@ -148,10 +145,19 @@ With the History and Asset memory pipeline hardened from top to bottom, we're in
 
 ---
 
-<p align="center">
-  <strong>Missed the big picture on how Probe 2D Engine is built?</strong>
-  <br /><br />
-  <a href="./Probe%202D%20Game%20Engine%20Overview.md">
-    <img src="https://img.shields.io/badge/%E2%86%90_Read_Previous_Report-Probe_2D_Game_Engine_Overview-0e639c?style=for-the-badge" alt="Read Previous Report: Probe 2D Game Engine Overview" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>Missed the big picture on how Probe 2D Engine is built?</strong><br /><br />
+      <a href="./Probe%202D%20Game%20Engine%20Overview.md"><strong>&larr;&nbsp;&nbsp;Read Previous Report: Probe 2D Game Engine Overview&nbsp;&nbsp;&rarr;</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+**Signed:**  
+**Cleon** — *Author & Lead Architect, Probe 2D Engine*  
+*F.O.R.G.E. Open Source Philanthropy • December 7, 2026*
+
+*Disclosure: All architectural design, engineering decisions, benchmarks, and technical content in this report are authored by Cleon (Probe 2D Engine). Gemini AI was used to assist with Markdown structuring, formatting, and presentation styling.*
