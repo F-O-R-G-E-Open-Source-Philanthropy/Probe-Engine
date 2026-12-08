@@ -191,7 +191,7 @@ By aligning with classic Unity 5–2023 workflows and pairing industry-standard 
 >
 > See how we audited our branching Undo/Redo tree against real GC and memory limits—achieving **0 bytes active RAM** on tombstoned assets and **virtualized 30,000-node rendering** on a 4 GB Chromebook.
 >
-> [**Read the Spec Report Analysis → (`probe_branching_history_spec_report.md`)**](./probe_branching_history_spec_report.md)
+> [**Read the Spec Report Analysis → (`[2] Probe 2D Branching History Spec Report Analysis.md`)**](./%5B2%5D%20Probe%202D%20Branching%20History%20Spec%20Report%20Analysis.md)
 
 ---
 
