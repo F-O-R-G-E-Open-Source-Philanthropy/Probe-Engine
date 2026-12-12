@@ -340,6 +340,17 @@ All inline learning links throughout this report point to independent game-devel
 
 ---
 
+## 10. Read the Previous Reports in This Series
+
+> ### ← Catch Up on the Earlier Probe 2D Reports
+>
+> Missed how this architecture started or want to see how the branching Undo/Redo tree scales to 30,000 steps with zero memory bloat on tombstoned assets? Jump back into the first two reports in the series:
+>
+> * **[← Read Report 2: Branching History & Zero-Bloat Scaling (`v0.11.0`)](https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/Reports/%5B2%5D%20Probe%202D%20Branching%20History%20Spec%20Report%20Analysis.md)**
+> * **[← Read Report 1: Probe 2D Game Engine Overview, Architecture & Mission (`v0.10.0`)](https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/Reports/Probe%202D%20Game%20Engine%20Overview.md)**
+
+---
+
 **Signed:**
 
 **Cleon Williams** — *Author & Lead Architect, Probe 2D Engine*
