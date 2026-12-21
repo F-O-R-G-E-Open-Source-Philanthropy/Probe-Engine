@@ -1,10 +1,14 @@
 # Probe 2D Engine — Automated Benchmark Report (`v0.14.4`)
 
 <p align="left">
-  <img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" width="26" valign="middle" />
+  <img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" width="45" valign="middle" />
+   
   <a href="https://playwright.dev/"><img src="https://img.shields.io/badge/Tested_with-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Tested with Playwright" /></a>
-  ![Benchmarks Passing](https://img.shields.io/badge/Benchmarks-9%2F9_Passing-22c55e?style=flat-square)
+  
+ ![Benchmarks Passing](https://img.shields.io/badge/Benchmarks-9%2F9_Passing-22c55e?style=flat-square)
+  
   ![Mode](https://img.shields.io/badge/Mode-Chromebook_Simulation-f5b800?style=flat-square)
+  
   <img src="https://img.shields.io/badge/Version-v0.14.4-0e639c?style=flat-square" alt="Probe 2D Version" />
 </p>
 
