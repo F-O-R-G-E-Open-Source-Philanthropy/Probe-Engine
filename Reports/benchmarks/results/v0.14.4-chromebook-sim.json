@@ -1,0 +1,302 @@
+{
+  "schemaVersion": "2.0.0",
+  "version": "v0.14.4",
+  "versionSource": "src/index.html (#top-bar brand badge)",
+  "domHeaderVersion": "v0.14.4",
+  "profile": "chromebook-sim",
+  "profileLabel": "Chromebook Simulation (4x CPU Throttle, 512 MB V8 Heap, 1366×768)",
+  "cpuThrottleRate": 4,
+  "heapLimitMB": 512,
+  "viewport": {
+    "width": 1366,
+    "height": 768
+  },
+  "rendererBackend": "WebGL2",
+  "gpuInfo": "ANGLE (Intel, Mesa Intel(R) Graphics (ADL GT2), OpenGL 4.6)",
+  "fixtures": {
+    "source": "benchmarks/sprites/",
+    "sheetCount": 4,
+    "totalSlices": 23,
+    "sheetNames": [
+      "Attack_1.png (640×128)",
+      "Attack_3.png (512×128)",
+      "Idle.png (768×128)",
+      "Walk.png (1024×128)"
+    ]
+  },
+  "timestamp": "2026-12-21T04:39:19.118Z",
+  "host": {
+    "os": "Linux 6.8.0-149-generic (x64)",
+    "cpuModel": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "cpus": 12,
+    "ramGB": 11.4
+  },
+  "suites": [
+    {
+      "id": "S-01",
+      "name": "Cold Boot, Header Version Sync & Zero-Error Smoke",
+      "category": "Core Startup",
+      "status": "PASS",
+      "summary": "1064.1 ms boot • WebGL2 • 19 modules • 0 errors",
+      "metrics": {
+        "bootMs": 1064.1,
+        "indexHtmlVersion": "v0.14.4",
+        "domHeaderVersion": "v0.14.4",
+        "versionMatched": true,
+        "rendererBackend": "WebGL2",
+        "gpu": "ANGLE (Intel, Mesa Intel(R) Graphics (ADL GT2), OpenGL 4.6)",
+        "loadedModules": 19,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "initialJsHeapMB": 18.56
+      },
+      "thresholds": {
+        "maxBootMs": 6000,
+        "maxErrors": 0
+      }
+    },
+    {
+      "id": "S-02",
+      "name": "Zero-Idle Editor CPU (Animation + Sprite Editor Open)",
+      "category": "Editor Efficiency",
+      "status": "PASS",
+      "summary": "0 active redraws • 0.41% JS CPU over 2.5s idle",
+      "metrics": {
+        "idleWindowSec": 2.5,
+        "activeRedrawsWhileIdle": 0,
+        "idleSkippedFrames": 150,
+        "jsScriptDurationMs": 10.33,
+        "browserTaskDurationMs": 31.62,
+        "jsCpuPercent": 0.41
+      },
+      "thresholds": {
+        "maxActiveRedraws": 0,
+        "maxJsCpuPercent": 6
+      }
+    },
+    {
+      "id": "S-03",
+      "name": "WebGL2 Batcher & Frustum Culling (500 Textured Sprites)",
+      "category": "Rendering",
+      "status": "PASS",
+      "summary": "60 FPS (P95 16.7 ms) • 1 draw calls • 200 culled • 1.44 MB VRAM",
+      "metrics": {
+        "spriteCount": 500,
+        "spriteSheetsBound": 4,
+        "avgFps": 60,
+        "avgFrameMs": 16.67,
+        "p95FrameMs": 16.7,
+        "p99FrameMs": 16.8,
+        "avgRenderCpuMs": 1.29,
+        "avgDrawCalls": 1,
+        "avgQuadsRendered": 302,
+        "avgFrustumCulled": 200,
+        "avgOcclusionCulled": 0,
+        "peakVramMB": 1.44,
+        "peakDecodedRamMB": 1.44
+      },
+      "thresholds": {
+        "maxDrawCalls": 12,
+        "minFrustumCulled": 150,
+        "maxP95FrameMs": 38
+      }
+    },
+    {
+      "id": "S-04",
+      "name": "Planck.js Physics2D Solver (100 Dynamic Bodies)",
+      "category": "Physics",
+      "status": "PASS",
+      "summary": "58.8 FPS (P95 16.7 ms) • 103 active bodies",
+      "metrics": {
+        "targetBodies": 100,
+        "peakPhysicsBodies": 103,
+        "avgFps": 58.8,
+        "avgFrameMs": 17,
+        "p95FrameMs": 16.7,
+        "p99FrameMs": 33.3
+      },
+      "thresholds": {
+        "minActiveBodies": 100,
+        "maxP95FrameMs": 40
+      }
+    },
+    {
+      "id": "S-05",
+      "name": "AnimationSystem 150-Actor Textured Multi-Object Stress",
+      "category": "Animation",
+      "status": "PASS",
+      "summary": "58.8 FPS (P95 16.8 ms) • 0.3 ms/frame anim CPU • 150 actors • 1.44 MB VRAM",
+      "metrics": {
+        "actorCount": 150,
+        "spriteSheetsAnimated": 4,
+        "peakActiveAnimations": 150,
+        "avgAnimCpuMs": 0.3,
+        "p95AnimCpuMs": 0.7,
+        "avgFps": 58.8,
+        "avgFrameMs": 17,
+        "p95FrameMs": 16.8,
+        "peakVramMB": 1.44,
+        "peakDecodedRamMB": 1.44
+      },
+      "thresholds": {
+        "minActiveActors": 150,
+        "maxAvgAnimCpuMs": 3.5,
+        "maxP95FrameMs": 40
+      }
+    },
+    {
+      "id": "S-06",
+      "name": "Authoring Tools, Sprite Editor & HistoryTree (50x Distinct Undo/Redo)",
+      "category": "Editor Tools",
+      "status": "PASS",
+      "summary": "SpriteEd 23.5 ms • AnimWin 121.1 ms • Shortcuts 142.2 ms • 50× Undo 5.3 ms/op",
+      "metrics": {
+        "spriteEditorOpenMs": 23.5,
+        "animationWindowOpenMs": 121.1,
+        "shortcutsModalOpenMs": 142.2,
+        "inputManagerModalOpenMs": 200.6,
+        "record50TotalMs": 99.8,
+        "undo50TotalMs": 264.8,
+        "redo50TotalMs": 406.3,
+        "stepsTested": 50,
+        "avgUndoOpMs": 5.3,
+        "avgRedoOpMs": 8.13,
+        "afterUndoX": 0,
+        "afterUndoY": 0,
+        "endX": 6.25,
+        "endY": 6.25,
+        "stateIntegrityVerified": true
+      },
+      "thresholds": {
+        "maxModalOpenMs": 300,
+        "maxAvgUndoOpMs": 15,
+        "minDistinctUndoSteps": 50
+      }
+    },
+    {
+      "id": "S-07",
+      "name": "Storage (ProbeFS), Texture RAM/VRAM & 128 MB Budget Guard",
+      "category": "Memory & Storage",
+      "status": "PASS",
+      "summary": "Peak Heap 102.92 MB • Texture RAM 1.44→0 MB / 128 MB • VRAM 1.44→0 MB • ProbeFS 9.1 ms",
+      "metrics": {
+        "peakJsHeapMB": 102.92,
+        "finalJsHeapMB": 16.17,
+        "peakDecodedRamMB": 1.44,
+        "postCleanupDecodedRamMB": 0,
+        "ramHighWaterGuardMB": 128,
+        "peakVramMB": 1.44,
+        "postCleanupVramMB": 0,
+        "probeFsRoundTripMs": 9.1,
+        "probeFsRoundTripOk": true
+      },
+      "thresholds": {
+        "maxPeakJsHeapMB": 256,
+        "maxDecodedRamMB": 128
+      }
+    },
+    {
+      "id": "S-08",
+      "name": "12-Hour Headless Soak & Modulo Precision (2,592,000 Frames)",
+      "category": "Long-Session Stability",
+      "status": "PASS",
+      "summary": "2.59M frames in 337.2 ms • Drift 6.71e-11 s • Heap Δ 107.7 KB • Events 43201",
+      "metrics": {
+        "simulatedHours": 12,
+        "totalFramesStepped": 2592000,
+        "wallExecutionMs": 337.2,
+        "floatingPointDriftSec": 6.715e-11,
+        "heapDeltaKB": 107.7,
+        "gcExposed": true,
+        "midFrameSteppedHitboxOk": true,
+        "loopEventsFired": 43201,
+        "pingPongEndBounceEvents": 37028,
+        "pingPongStartBounceEvents": 18515
+      },
+      "thresholds": {
+        "maxDriftSec": 0.0001,
+        "maxHeapDeltaKB": 2048
+      }
+    },
+    {
+      "id": "S-09",
+      "name": "Standalone Export Boundary Static Audit (Tier 1 vs Tier 2)",
+      "category": "Export Integrity",
+      "status": "PASS",
+      "summary": "28 runtime files (1034.6 KB raw) • 0 editor boundary leaks",
+      "metrics": {
+        "tier1FilesScanned": 28,
+        "tier1RawSourceKB": 1034.6,
+        "excludedEditorOnlyFiles": [
+          "assets/SpriteSlicer.js",
+          "core/ProjectManager.js"
+        ],
+        "editorBoundaryViolations": 0,
+        "violations": []
+      },
+      "thresholds": {
+        "maxViolations": 0
+      }
+    }
+  ],
+  "heapTimeline": [
+    {
+      "stage": "Cold Boot",
+      "jsHeapUsedMB": 18.56,
+      "jsHeapTotalMB": 29.32,
+      "decodedRamMB": 0,
+      "vramMB": 0,
+      "nodes": 4605
+    },
+    {
+      "stage": "Idle Tools",
+      "jsHeapUsedMB": 14.81,
+      "jsHeapTotalMB": 31.57,
+      "decodedRamMB": 0,
+      "vramMB": 0,
+      "nodes": 5475
+    },
+    {
+      "stage": "500 Sprites",
+      "jsHeapUsedMB": 102.92,
+      "jsHeapTotalMB": 148.14,
+      "decodedRamMB": 1.44,
+      "vramMB": 1.44,
+      "nodes": 1653354
+    },
+    {
+      "stage": "100 Physics",
+      "jsHeapUsedMB": 36.32,
+      "jsHeapTotalMB": 101.27,
+      "decodedRamMB": 1.44,
+      "vramMB": 0,
+      "nodes": 272319
+    },
+    {
+      "stage": "150 Actors",
+      "jsHeapUsedMB": 37.84,
+      "jsHeapTotalMB": 101.59,
+      "decodedRamMB": 1.44,
+      "vramMB": 1.44,
+      "nodes": 348726
+    },
+    {
+      "stage": "Tools & Undo",
+      "jsHeapUsedMB": 53.28,
+      "jsHeapTotalMB": 101.84,
+      "decodedRamMB": 1.44,
+      "vramMB": 1.44,
+      "nodes": 496901
+    },
+    {
+      "stage": "Post-Cleanup",
+      "jsHeapUsedMB": 16.17,
+      "jsHeapTotalMB": 98.36,
+      "decodedRamMB": 0,
+      "vramMB": 0,
+      "nodes": 487812
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}
