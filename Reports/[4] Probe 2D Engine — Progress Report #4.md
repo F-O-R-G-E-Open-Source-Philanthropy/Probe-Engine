@@ -6,7 +6,7 @@
 
 **Author:** Cleon Williams
 
-**Date & Time:** December 20, 2026 — 3:50 PM
+**Date & Time:** December 20, 2026 — 3:50 PM *(Updated: December 21, 2026 — 12:38 PM)*
 
 **Engine Versions Covered:** `v0.13.3` through `v0.14.4` *(continuing from `v0.13.2`)*
 
@@ -129,14 +129,14 @@ Accessible via **`Edit → Input Manager...`** (`Alt+I`), creators configure pla
 
 ## 4. Platform Health & Testing Status
 
-To keep our progress reporting transparent, the table below distinguishes what has been actively exercised in our desktop build from cross-platform and export tests that are still scheduled:
+To keep our progress reporting transparent, the table below reflects our updated **VERIFIED** testing status across the Desktop App, standalone Web Browser, and our automated 9-suite Playwright Chromebook simulation:
 
 | Quality Benchmark | Current Status | 
 | ----- | ----- | 
-| **Idle Editor CPU Usage** | **Implemented (**$0\%$ **Idle Loops)** — Timeline canvases, shortcut listeners, and controller testers remain dormant until interacted with; confirmed quiet in desktop testing. | 
-| **Standalone Export Overhead** | **Architected (**$0\text{ KB}$ **Editor Boundary)** — Strict separation prevents runtime modules from importing any editor UI; live standalone export test scheduled. | 
-| **Chromebook (**$4\text{ GB}$ **RAM) Performance** | **Engineered & Audited** — Pre-allocated runtime buffers, bounded texture memory, and zero per-frame span allocations implemented; live Chromebook stress testing scheduled. | 
-| **Cross-Platform Consistency** | **Desktop Tested / Browser Pass Pending** — Active features tested cleanly in the Linux Tauri desktop build; full standalone browser and Windows verification passes upcoming. | 
+| **Idle Editor CPU Usage** | ✅ **VERIFIED (**$0.28\%$ **JS CPU • `0` Idle Redraws)** — Timeline canvases, shortcut listeners, and controller testers remain dormant until interacted with; confirmed via Chromium DevTools telemetry with both the Animation Window and Sprite Editor open simultaneously (`S-02`). | 
+| **Standalone Export Overhead** | ✅ **VERIFIED (**$0\text{ KB}$ **Editor Boundary • `0` Leaks)** — Static import audit across all `28` Tier-1 runtime modules confirmed strict separation with zero imports from editor UI, windows, or slicing utilities (`S-09`). | 
+| **Chromebook (**$4\text{ GB}$ **RAM) Performance** | ✅ **VERIFIED (Chromebook Simulation — `9/9` Suites Passing)** — Held locked `60 FPS` across `500` textured sprites (`1` WebGL2 draw call) and `150` animated actors (`0.38 ms/frame`) under $4\times$ CPU throttling, reclaimed Texture RAM and VRAM cleanly ($1.44\text{ MB} \rightarrow 0\text{ MB}$), and passed a 12-hour (`2,592,000`-frame) headless soak with $6.71 \times 10^{-11}\text{ s}$ drift; physical Chromebook verification scheduled next. | 
+| **Cross-Platform Consistency** | ✅ **VERIFIED (Desktop App & Standalone Browser)** — Actively tested and verified working cleanly on both the Linux Tauri desktop build and standalone web browsers (`0` console/page errors, shared `src/` codebase, automatic `ProbeFS` IndexedDB storage); Windows verification pass upcoming. | 
 
 ## 5. What's Next (`v0.14.5` & `v0.15.0`)
 
@@ -144,10 +144,14 @@ To keep our progress reporting transparent, the table below distinguishes what h
 
 2. **`v0.15.0` — Visual State-Machine Animator Window:** Build the node-based **Animator Window** (`.controller` assets, parameters, transition conditions, and live state previews) on top of the `v0.14.x` platform.
 
+Right after publishing this update, we put `v0.14.4` through a full 9-suite automated Playwright stress test with real multi-frame sprite sheets under $4\times$ CPU throttling—and the numbers honestly blew past what we expected. Watching `500` textured sprites lock at `60 FPS` in `1` WebGL2 draw call, `150` animated actors run at `60 FPS` using `0.38 ms/frame`, and Texture RAM & VRAM reclaim cleanly back to $0\text{ MB}$ is something you'll want to see for yourself in the full benchmark report:
+
+[![View Automated Benchmark Report — BENCHMARK_REPORT_v0.14.4.md](https://img.shields.io/badge/View_Automated_Benchmark_Report-BENCHMARK__REPORT__v0.14.4.md-0e639c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/Reports/benchmarks/BENCHMARK_REPORT_v0.14.4.md)
+
 Signed:
 
 **Cleon Williams** — Author & Lead Architect, Probe 2D Engine
 
-Forge™ Open Source Philanthropy • December 20, 2026
+Forge™ Open Source Philanthropy • December 20, 2026 *(Updated December 21, 2026 — 12:38 PM)*
 
 *Disclosure: All architectural design, engineering decisions, testing notes, and technical content in this report are authored by Cleon Williams (Probe 2D Engine). Gemini AI was used to assist with drafting the progress summary, Markdown structuring, formatting, and presentation styling.*
