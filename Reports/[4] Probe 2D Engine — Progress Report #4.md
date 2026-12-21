@@ -6,7 +6,7 @@
 
 **Author:** Cleon Williams
 
-**Date & Time:** December 20, 2026 — 3:50 PM *(Updated: December 21, 2026 — 12:38 PM)*
+**Date & Time:** December 20, 2026 — 3:50 PM *(Updated: December 21, 2026 — 1:06 PM)*
 
 **Engine Versions Covered:** `v0.13.3` through `v0.14.4` *(continuing from `v0.13.2`)*
 
@@ -146,7 +146,7 @@ To keep our progress reporting transparent, the table below reflects our updated
 
 Right after publishing this update, we put `v0.14.4` through a full 9-suite automated Playwright stress test with real multi-frame sprite sheets under $4\times$ CPU throttling—and the numbers honestly blew past what we expected. Watching `500` textured sprites lock at `60 FPS` in `1` WebGL2 draw call, `150` animated actors run at `60 FPS` using `0.38 ms/frame`, and Texture RAM & VRAM reclaim cleanly back to $0\text{ MB}$ is something you'll want to see for yourself in the full benchmark report:
 
-[![View Automated Benchmark Report — BENCHMARK_REPORT_v0.14.4.md](https://img.shields.io/badge/View_Automated_Benchmark_Report-BENCHMARK__REPORT__v0.14.4.md-0e639c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/Reports/benchmarks/BENCHMARK_REPORT_v0.14.4.md)
+[![View Benchmark Report — BENCHMARK_REPORT_v0.14.4.md](https://img.shields.io/badge/View_Automated_Benchmark_Report-BENCHMARK__REPORT__v0.14.4.md-0e639c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/F-O-R-G-E-Open-Source-Philanthropy/Probe-Engine/blob/main/Reports/benchmarks/BENCHMARK_REPORT_v0.14.4.md)
 
 Signed:
 
